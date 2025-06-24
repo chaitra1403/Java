@@ -1,0 +1,5 @@
+petId,additionalMetadata,filePath,fileName,fileType
+"123","Sample metadata","classpath:dog.jpg","dog.jpg","image/jpeg"
+"456","Another metadata","classpath:cat.png","cat.png","image/png"
+"789","No file metadata","classpath:dog.jpg","dog.jpg","image/jpeg"
+"101","Another test","classpath:cat.png","cat.png","image/png"
