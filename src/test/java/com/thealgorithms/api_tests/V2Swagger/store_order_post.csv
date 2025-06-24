@@ -1,0 +1,4 @@
+id,petId,quantity,shipDate,status,complete
+"1","101","5",2023,"placed","true"
+"2","102","10",2023,"approved","false"
+"3","103","15",2023,"delivered","true"
